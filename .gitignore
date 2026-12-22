@@ -1,0 +1,9 @@
+data/
+features_v2/
+preds_v2/
+preds_v2x/
+__pycache__/
+*.npy
+*.npz
+*.pkl
+*.pt
